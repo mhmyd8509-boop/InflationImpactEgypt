@@ -1,44 +1,42 @@
-# -.
-# 📌 مشروع تحليل التضخم وتأثيره على أسعار الغذاء والعقارات والسياحة في مصر
+🇪🇬 Egypt Economic Intelligence
+📌 Project Description
+Egypt Economic Intelligence is an interactive Power BI dashboard that combines data from multiple economic sectors into a single analytical platform.
 
-## 👥 أعضاء الفريق
-- Mahmoud Hemaid Saeed Obaid Allah (Leader)
-- Hadeer Magdy Hanafy Gebril
-- Khloud Mostafa Abdalkader Abdallatif
-- Mohamed Abdelsamad Mohamed
+The project integrates food prices, real estate, tourism, and wealth datasets to provide a comprehensive view of economic trends and support data-driven decision making.
 
----
+⚠️ The Problem
+Economic data is often scattered across multiple sources, making it difficult to understand how different sectors interact and influence each other.
 
-## ⚠️ المشكلة
-التضخم أدى إلى ارتفاع أسعار الغذاء والعقارات بشكل ملحوظ، مما أثر على تكلفة المعيشة وجاذبية مصر كسوق سياحي اقتصادي.  
-في المقابل، الأغنياء يستثمرون في السياحة الفاخرة باعتبارها أكثر المجالات ضمانًا وربحية.  
+💡 The Solution
+A unified Power BI report that brings together food inflation, real estate, tourism, and wealth indicators in one interactive experience.
 
----
-
-## 🎯 الأهداف
-- دراسة العلاقة بين التضخم وزيادة أسعار الغذاء والعقارات.  
-- تحليل تأثير ارتفاع الأسعار على السياحة (عدد السياح، حجم الإنفاق).  
-- توضيح دور الأغنياء في الاستثمار السياحي كوسيلة لتعويض أثر التضخم.  
-
----
-
-## 📊 البيانات المستخدمة
-- **Food Prices Dataset**: بيانات شهرية لأسعار الغذاء الأساسية في مصر (2010–2012).  
-- **Real Estate Listings Dataset**: بيانات أسعار العقارات في مصر.  
-- **Tourism Dataset**: بيانات عدد السياح، المدن التي تمت زيارتها، مدة الرحلة، والإنفاق.  
-- **Billionaires Statistics Dataset**: بيانات عن عدد الأغنياء عالميًا ومحليًا كمؤشر على الاستثمار.  
-
----
-
-## 🛠️ الأدوات
-- **Excel**: تنظيف وتجهيز البيانات ورسم المخططات الأولية.  
-- **SQL**: ربط وتحليل الجداول المختلفة.  
-- **Power BI**: تصميم Dashboard تفاعلي يوضح العلاقة بين التضخم والأسعار والسياحة والاستثمار.  
-
----
-
-## 📂 المستندات المرفوعة
-- Project Planning & Management  
-- Literature Review  
-- Requirements Gathering  
-(جميعها موجودة داخل مجلد `Phase_1_Documentation`)
+🌟 Key Features
+Interactive KPI Cards
+Dynamic Slicers and Filters
+Data Modeling
+Drill-Through Navigation
+Cross-Sector Analysis
+Executive Summary Dashboard
+Egypt vs Global Insights
+📊 Datasets
+Food Prices Dataset
+Real Estate Dataset
+Tourism Dataset
+Billionaires Dataset
+🛠️ Technologies Used
+Power BI
+Power Query
+DAX
+Excel
+📈 Dashboard Pages
+Executive Summary
+Food Inflation Analysis
+Real Estate Analysis
+Tourism Analysis
+Wealth Distribution
+👥 Team 3
+Mahmoud Hemaid Saeed Obaid Allah  ( TL)
+Khloud Mostafa Abdalkader Abdallatif
+Mohamed abdelsamad mohamed 
+Hadeer Magdy Hanafy Gebril
+🚀 DEPI Graduation Project
